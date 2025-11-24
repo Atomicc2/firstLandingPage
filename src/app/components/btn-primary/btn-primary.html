@@ -3,12 +3,9 @@
     [class]="'btn ' + variant"
     [disabled]="disabled"
 >
-    <span>
         @if (!loading) {
             {{ btnText }}
         } @else {
             carregando...
         }
-    </span>
-
 </button> 
